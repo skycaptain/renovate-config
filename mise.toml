@@ -5,12 +5,11 @@
 # SPDX-License-Identifier: BSD-3-Clause
 #
 [tools]
-biome = "2.6.4"
-pre-commit = "4.7.0"
-python = "3.15.2"
+biome = "2.6.11"
+prek = "0.6.1"
 
 [settings]
 lockfile = true
 
 [tasks."dev:check"]
-run = 'pre-commit run --all-files --verbose'
+run = 'prek run --all-files --verbose'
