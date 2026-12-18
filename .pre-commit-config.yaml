@@ -63,10 +63,10 @@ repos:
         exclude: ^.vscode/
       - id: check-renovate
         files: &renovate-files |
-            (?x)^(
-                default\.json
-                | ^renovate\/.*\.json$
-            )$
+          (?x)^(
+              default\.json
+              | ^renovate\/.*\.json$
+          )$
   - repo: https://github.com/biomejs/pre-commit
     rev: "v2.6.4"
     hooks:
