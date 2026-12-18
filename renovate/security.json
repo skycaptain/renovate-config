@@ -1,0 +1,11 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "security:gomodIndirectSecurityUpdates",
+    "security:minimumReleaseAgeCrate",
+    "security:minimumReleaseAgeNpm",
+    "security:minimumReleaseAgePypi",
+    "security:openssf-scorecard"
+  ],
+  "minimumReleaseAgePackageManagerSync": true
+}
